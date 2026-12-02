@@ -10,7 +10,7 @@
 
 ### Quick Start
 ```bash
-git clone [https://github.com/Georgiano555/PlainSign.git](https://github.com/Georgiano555/PlainSign.git)
+git clone https://github.com/Georgiano555/PlainSign.git
 cd PlainSign
 pip install -r requirements.txt
 streamlit run app.py
